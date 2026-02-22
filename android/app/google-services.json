@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "708624025308",
+    "project_id": "impostra-f55f5",
+    "storage_bucket": "impostra-f55f5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:708624025308:android:bc30ea6f3f0d14d9531619",
+        "android_client_info": {
+          "package_name": "com.impostra.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYTBJqShh305WDaPm2pk7nFu8yVcpN25k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
