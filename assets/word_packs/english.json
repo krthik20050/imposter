@@ -1,0 +1,34 @@
+{
+  "categories": {
+    "animals": [
+      "Lion", "Tiger", "Elephant", "Giraffe", "Zebra", 
+      "Kangaroo", "Panda", "Penguin", "Dolphin", "Whale",
+      "Gorilla", "Wolf", "Fox", "Rabbit", "Deer", 
+      "Monkey", "Horse", "Cheetah", "Octopus", "Eagle"
+    ],
+    "food": [
+      "Pizza", "Burger", "Sushi", "Pasta", "Taco",
+      "Biryani", "Donut", "Ice Cream", "Sandwich", "Salad",
+      "Steak", "Ramen", "Pancake", "Waffle", "Chocolate",
+      "Croissant", "Hot dog", "Popcorn", "Omelette", "Brownie"
+    ],
+    "sports": [
+      "Football", "Basketball", "Tennis", "Cricket", "Baseball",
+      "Hockey", "Golf", "Swimming", "Boxing", "Volleyball",
+      "Rugby", "Badminton", "Table Tennis", "Fencing", "Archery",
+      "Surfing", "Skiing", "Cycling", "Running", "Chess"
+    ],
+    "places": [
+      "Paris", "New York", "London", "Tokyo", "Dubai",
+      "Rome", "Sydney", "Barcelona", "Berlin", "Toronto",
+      "Venice", "Cairo", "Moscow", "Istanbul", "Rio de Janeiro",
+      "Singapore", "Hong Kong", "Mumbai", "Seoul", "Amsterdam"
+    ],
+    "objects": [
+      "Laptop", "Smartphone", "Camera", "Headphones", "Watch",
+      "Key", "Wallet", "Pen", "Notebook", "Umbrella",
+      "Flashlight", "Compass", "Map", "Backpack", "Sunglasses",
+      "Radio", "Mirror", "Candle", "Bicycle", "Clock"
+    ]
+  }
+}
